@@ -8,7 +8,8 @@ const config = {
   serverExternalPackages: ["@takumi-rs/image-response"],
   images: {
     minimumCacheTTL: 60 * 60 * 5,
-    unoptimized: false,
+    // Serve original assets directly when hosted image optimization is unavailable.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
